@@ -11,7 +11,8 @@
 (3) Perform georeferencing
 
      
-      ![지오레퍼런서 과정](https://github.com/yoonjounsou/js/assets/143980347/4d08c711-547b-4176-af4f-efff6412ae2b)
+      
+      ![지오레퍼런서 과정](https://github.com/yoonjounsou/js/assets/143980347/eb9fe329-5c7e-451e-8220-0f8e224147df)
       좌표가 없는 이미지에 지상기준점(GCP)를 입력하고 대응되는 위치를 QGIS 지도상에서 선택하여 이미지를 변환함
       이 이미지에서는 GCP를 총 6곳을 입력함
 
