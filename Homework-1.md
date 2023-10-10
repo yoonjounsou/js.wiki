@@ -1,17 +1,18 @@
-(1) Get a shapefile for any area in Korea
-      - Display it and report the CRS (coordinate system)
-      - Set up a correct CRS. Make sure that it's matched with your background map
-      - Report the attribution table. (what fields it has, how many data entries it has, etc.)
+(1) 한국의 모든 지역에 대한 Shapefile을 얻기
+        - 이를 표시하고 CRS(좌표계)를 보고합니다.
+          
+        - 올바른 CRS를 설정하십시오.
+          EPSG : 5186
+        - 속성표를 보고합니다. (어떤 필드가 있는지, 얼마나 많은 데이터 항목이 있는지 등)
+         
+(2) 해당 지역에 대한 스프레드시트(csv 또는 xls)를 가져오기
+        - 스프레드시트에 대한 보고서(이름, 필드, 크기, 항목 수, 범위 등)
+        - 위의 모양 파일에 결합할 필드를 지정하세요.
+        - "join" 과정에 필요한 모든 과정을 보여줍니다. (관련 화면 캡처 이미지 모두 첨부)
 
-(2) Get a spreadsheet (csv or xls) for the area
-      - Report about the spreadsheet (name, fields, size, number of entries, extent, etc.)
-      - Specify which fields you're going to join to the shape file above
-      -  Show all processes required for the "join" process. (Attach all relevent screeen capture images)
-
-(3) Perform georeferencing
+(3)지오레퍼런서 실행
 
      
-      
       ![지오레퍼런서 과정](https://github.com/yoonjounsou/js/assets/143980347/eb9fe329-5c7e-451e-8220-0f8e224147df)
       좌표가 없는 이미지에 지상기준점(GCP)를 입력하고 대응되는 위치를 QGIS 지도상에서 선택하여 이미지를 변환함
       이 이미지에서는 GCP를 총 6곳을 입력함
