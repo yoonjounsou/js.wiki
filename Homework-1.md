@@ -1,6 +1,7 @@
-(1) 한국의 모든 지역에 대한 Shapefile을 얻기
-          좌표계
-          속성표
+(1) 부산광역시에 대한 Shapefile을 찾고 QGIS에 불러오기
+    -shapefile명 : LARD_ADM_SECT_SGG_부산
+    -출처 : http://data.nsdi.go.kr/dataset/15144
+    -기존 좌표계 : korea 2000/Unified CS(EPSG : 5179)
           
 (2) 해당 지역에 대한 스프레드시트(csv 또는 xls)를 가져오기
         - 스프레드시트에 대한 보고서(이름, 필드, 크기, 항목 수, 범위 등)
