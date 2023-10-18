@@ -39,6 +39,7 @@ _(join 결과)_
 
 ### (3)지오레퍼런싱(Georeferencing)
 - 래스터 데이터의 각 화에서 실세계 좌표를 할당하는 과정
+- 사용된 지도 : 구글 지도
 - 사용된 지도의 출처 : https://www.google.com/maps?authuser=0 (설정에서 라벨 제거)
 <img src="https://github.com/yoonjounsou/js/assets/143980347/7e9c46dc-4dec-430f-bc48-71e61790d0bd" width="1000" height="600"/>
 
